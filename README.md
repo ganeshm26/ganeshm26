@@ -1,91 +1,133 @@
 <div align="center">
 
-<!-- ================= HERO FRONT PAGE ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0369A1,70:0284C7,100:0F766E&height=240&section=header&text=GANESH%20MALAPPANAVAR&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Network%20Support%20Engineer%20%7C%20SD-WAN%20%7C%20IoT%20Telemetry%20%7C%20Cloud%20%26%20Security&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Ganesh Malappanavar Hero Banner"/>
+# Ganesh Malappanavar
 
-<br/>
+**Network Support Engineer &amp; IT Support Aspirant** &nbsp;·&nbsp; **Computer Engineering Diploma (2024–2027)** &nbsp;·&nbsp; **Chennai &amp; Dharwad / Hubballi**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Diploma+in+Computer+Engineering+(2024%E2%80%932027+%7C+85%25);Routing%2C+Switching%2C+VLANs+%26+Firewall+Rules;CCNA+Foundations+%26+Multi-Branch+SD-WAN;ESP32+%26+Arduino+UNO+Telemetry+%2B+MySQL" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<!-- Primary Links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/ganesh-malappanavar-953167453"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://ganeshm26.github.io/Ganesh-Malappanavar/"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/ganeshm26"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:ganesh.m.2027@rkmshome.org"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<!-- Quick Metadata Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Target-Network%20%26%20IT%20Support-10B981?style=flat-square&logo=checkmarx&logoColor=white" alt="Role"/>
-  <img src="https://img.shields.io/badge/Base-Chennai%20%7C%20Dharwad%20%2F%20Hubballi-0F4C81?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Languages-KN%20%7C%20EN%20%7C%20HI%20%7C%20TA-6D28D9?style=flat-square&logo=googletranslate&logoColor=white" alt="Languages"/>
-  <img src="https://komarev.com/ghpvc/?username=ganeshm26&label=Profile%20Views&color=0284C7&style=flat-square" alt="Views"/>
-</p>
-
-<!-- Front Page Highlights -->
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/48/network-cable.png" width="36" alt="Networking"/><br/>
-      <b>85% Diploma</b><br/>
-      <sub>Computer Engineering</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/48/security-shield-green.png" width="36" alt="SD-WAN"/><br/>
-      <b>SD-WAN Lab</b><br/>
-      <sub>State Hackathon</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/48/arduino.png" width="36" alt="IoT"/><br/>
-      <b>Dual-MCU IoT</b><br/>
-      <sub>ESP32 + UNO R3</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/48/certificate.png" width="36" alt="Certifications"/><br/>
-      <b>6 Certifications</b><br/>
-      <sub>Cisco · Cabling · AI</sub>
-    </td>
-  </tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F4C81?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
+[![Email](https://img.shields.io/badge/Email-0284C7?style=flat-square&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
+[![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/ganeshm26)
 
 </div>
 
 ---
 
-## 🧭 Objective & Summary
-
-> **Ganesh Malappanavar** — Motivated Computer Engineering diploma student (**Ramakrishna Mission Polytechnic College, Chennai**, 85%) with hands-on work in networking, routing and switching, cloud interests, and IoT-based projects, including state-level hackathon participation. Seeking an entry-level **Network Support Engineer** or **IT Support** role focused on uptime, structured troubleshooting, and reliable operations[cite: 1].
+> **Executive Summary** — Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on enterprise networking, routing &amp; switching, network security fundamentals, and sensor-driven IoT automation. Experienced in multi-branch **SD-WAN** architecture from a state-level hackathon, automated hardware telemetry systems, and database-backed applications. Targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles.
 
 ---
 
-## 🏗️ High-Level System Architecture (HLD)
+## Architecture &amp; Operational Snapshot
 
-```mermaid
-flowchart LR
-    subgraph EDGE["🌐 Edge & Branch Sites"]
-        LAN["Campus / Branch LANs\n(IPv4 · Subnetting · VLANs)"]
-        IOT["Solar Telemetry Node\n(Arduino UNO R3 + ESP32\nINA219 · LDR · DHT11)"]
-        ACT["Actuator Loop\n(L298N Driver + 12V Mist Pump)"]
-    end
+| Dimension | Focus Area | Practical Verification |
+| :--- | :--- | :--- |
+| **Enterprise Routing &amp; Switching** | IP Addressing, Subnetting, VLANs, Routing, ACLs, Firewall | Cisco Packet Tracer, GNS3, CCNA study labs |
+| **Network Services &amp; Access** | DNS, DHCP, HTTP, Segmentation, Failover Policies | Reachability checks, lease/path diagnostics |
+| **Embedded &amp; IoT Systems** | Arduino UNO R3, ESP32, INA219, LDR, DHT11, L298N | Sensor calibration, automated actuator control |
+| **Software &amp; Data Layer** | Python, C, HTML5, MySQL, GitHub, VirtualBox | CRUD workflows, schema hygiene, versioned builds |
 
-    subgraph NET["🛡️ Routing, Switching & Security"]
-        SW["Switches\n(Static & Dynamic Routing · Switching)"]
-        SEC["Access & Perimeter\n(ACLs · Firewall Rules · DNS/DHCP/HTTP)"]
-        SDWAN["SD-WAN Control Plane\n(Dynamic Path Selection · Policy Routing)"]
-    end
+---
 
-    subgraph APP["🗄️ Applications & Data Layer"]
-        WEB["Web Applications\n(Book Management · Python · C · HTML)"]
-        DB["MySQL Database\n(Inventory · Members · Records)"]
-    end
+## Tech Stack
 
-    IOT -->|"Wireless Telemetry"| LAN
-    LAN --> SW --> SEC --> SDWAN
-    SDWAN <-->|"Centralized Policy"| WEB
-    WEB --> DB
-    IOT -.->|"Power Loss Trigger"| ACT
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>Networking &amp; Security</strong><br/><br/>
+      <img src="https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat-square" />
+      <img src="https://img.shields.io/badge/Subnetting-0284C7?style=flat-square" />
+      <img src="https://img.shields.io/badge/VLANs-0369A1?style=flat-square" />
+      <img src="https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=flat-square" />
+      <img src="https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat-square" />
+      <img src="https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat-square" />
+      <img src="https://img.shields.io/badge/CCNA-049FD9?style=flat-square&logo=cisco&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <strong>Languages &amp; Databases</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>Operating Systems &amp; IoT</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Windows%2010-0078D6?style=flat-square&logo=windows&logoColor=white" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+      <img src="https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat-square&logo=arduino&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <strong>Simulation &amp; Developer Tools</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square" />
+      <img src="https://img.shields.io/badge/GNS3-0D2C40?style=flat-square" />
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+      <img src="https://img.shields.io/badge/PyCharm-21D789?style=flat-square&logo=pycharm&logoColor=black" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat-square&logo=arduino&logoColor=white" />
+      <img src="https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Featured Projects
+
+<details open>
+<summary><strong>SD-WAN (Software-Defined Wide Area Network)</strong> — <code>State-Level Hackathon</code></summary>
+<br/>
+
+- **Challenge:** Static multi-branch WAN routing slows failover and complicates policy enforcement.
+- **Design:** Centralized control-plane architecture with dynamic path selection, traffic segmentation, and policy-based steering.
+- **Outcome:** Improved link utilization, resilience under transport degradation, and centralized security visibility.
+- **Stack:** `SD-WAN` · `Routing` · `Security`
+
+</details>
+
+<details open>
+<summary><strong>Automatic Solar Panel Cleaning Machine</strong> — <code>Academic Project</code></summary>
+<br/>
+
+- **Challenge:** Dust accumulation lowers photovoltaic efficiency while manual washing wastes labor and water.
+- **Design:** Dual-controller unit using **Arduino UNO R3** and **ESP32** with **INA219**, **LDR**, and **DHT11** sensors for efficiency monitoring.
+- **Outcome:** Automates a **12V mist spray pump** and **L298N microfiber roller** on power loss to restore generation with minimal water.
+- **Stack:** `Arduino UNO R3` · `ESP32` · `Python` · `C` · `HTML`
+
+</details>
+
+<details open>
+<summary><strong>Library Management System</strong> — <code>Mini Project</code></summary>
+<br/>
+
+- **Challenge:** Manual ledgers delay cataloging, borrowing/return verification, and inventory audits.
+- **Design:** Web-based circulation workflow supporting book lookup, issuing, return tracking, and member management backed by **MySQL**.
+- **Outcome:** Faster check-in/check-out operations with fewer record discrepancies.
+- **Stack:** `Python` · `C` · `HTML` · `MySQL`
+
+</details>
+
+---
+
+## Education
+
+| Qualification | Institution | Duration |
+| :--- | :--- | :---: |
+| **Diploma in Computer Engineering** | Ramakrishna Mission Polytechnic College, Mylapore, Chennai - 04 | 2024–2027 |
+| **SSLC** | Dakshina Kannada Zilla Panchayat Government High School, Polali, KSEAB, Karnataka | 2023–2024 |
+
+---
+
+## Credentials, Activities &amp; Recognition
+
+| Certifications | Co-Curricular Activities | Awards &amp; Competencies |
+| :--- | :--- | :--- |
+| • Information Network Cabling<br>• C Programming Training<br>• Cybersecurity<br>• IT Network System Administration<br>• AI (Intermediate)<br>• IoT (Internet of Things) | • Attended **REC Class**<br>• **Naan Mudhalvan:** IT Network System Administrator<br>• **Naan Mudhalvan:** IT Infrastructure Cabling<br>• **Naan Mudhalvan:** Industrial Metaverse | • **State-Level Hackathon** — Participant<br>• **Cisco Online Certifications**<br>• **Government Online Certification**<br>• Teamwork · Leadership · Problem Solving · Time Management |
+
+---
+
+## Contact
+
+- **Email:** `ganesh.m.2027@rkmshome.org` &nbsp;|&nbsp; **Phone:** `+91 9900462596`
+- **Languages:** Kannada · English · Hindi · Tamil
+- **Location:** 57, Naduvin Oni, Kambaraganavi, Dharwad, Hubballi Dist, Karnataka - 580007
