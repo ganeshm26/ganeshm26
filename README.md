@@ -6,15 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&pause=1100&color=DC2626&center=false&vCenter=true&width=760&lines=Network+Support+Engineer+%26+IT+Support+Aspirant;Diploma+in+Computer+Engineering+(2024%E2%80%932027);SD-WAN+%7C+Routing+%26+Switching+%7C+IoT+Builder" alt="Ganesh Malappanavar Roles" />
 </a>
 
-[LinkedIn](https://www.linkedin.com/in/ganesh-malappanavar-953167453) &nbsp;•&nbsp; [Email](mailto:ganesh.m.2027@rkmshome.org) &nbsp;•&nbsp; [Portfolio](https://ganeshm26.github.io/Ganesh-Malappanavar/) &nbsp;•&nbsp; [GitHub](https://github.com/ganeshm26)
-
 </div>
 
 ---
 
-## **About Me**
+# 👤 **About Me**
 
-I am **Ganesh Malappanavar**, a Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on enterprise networking, routing & switching, network security fundamentals, and sensor-driven IoT automation. My background combines lab simulation with practical engineering—spanning multi-branch **SD-WAN** architecture from a state-level hackathon, automated hardware telemetry systems, and database-backed applications. Targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles.
+&nbsp;&nbsp;&nbsp;&nbsp;I am **Ganesh Malappanavar**, a Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on enterprise networking, routing & switching, network security fundamentals, and sensor-driven IoT automation. My background combines lab simulation with practical engineering—spanning multi-branch **SD-WAN** architecture from a state-level hackathon, automated hardware telemetry systems, and database-backed applications. Targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles.
 
 ---
 
@@ -140,4 +138,6 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 📞 **Phone:** `990046296`  
 ✉️ **Email:** [ganesh.m.2027@rkmshome.org](mailto:ganesh.m.2027@rkmshome.org)  
 🔗 **LinkedIn:** [ganesh malappanavar](https://www.linkedin.com/in/ganesh-malappanavar-953167453)  
+🌐 **Portfolio:** [Ganesh Malappanavar](https://ganeshm26.github.io/Ganesh-Malappanavar/)  
+💻 **GitHub:** [ganeshm26](https://github.com/ganeshm26)  
 📍 **Address:** Dharwad, Karnataka, 580007
