@@ -19,14 +19,40 @@
 
 ---
 
-## 🛠️ Technical Skills (Detailed Breakdown)
+## 🛠️ Technical Skills
 
-| Domain | Core Capabilities &amp; Practical Scope | Tools &amp; Stack |
-| :--- | :--- | :--- |
-| **Networking &amp; Security** | Hierarchical IP addressing, subnetting, VLAN segmentation, static &amp; dynamic routing, switching fundamentals, DNS/DHCP/HTTP flows, ACLs, and firewall rules | `CCNA` `IP Addressing` `Subnetting` `VLANs` `Routing & Switching` `DNS/DHCP/HTTP` `ACLs` `Firewall Rules` |
-| **Programming &amp; Databases** | Structured scripting, embedded logic, web interfaces, relational schema design, querying, and CRUD workflows | `Python` `C` `HTML5` `MySQL` |
-| **Operating Systems &amp; IoT** | Windows 10 administration, microcontroller prototyping, sensor telemetry, and actuator control loops | `Windows 10` `ESP32` `Arduino UNO` |
-| **Simulation &amp; Dev Tools** | Virtual topology testing, packet/path verification, virtualization, code editing, and version control | `Cisco Packet Tracer` `GNS3` `VS Code` `PyCharm` `GitHub` `Arduino IDE` `Oracle VirtualBox` |
+### 🌐 Networking &amp; Security
+Hierarchical IP addressing, subnetting, VLAN segmentation, static &amp; dynamic routing, switching fundamentals, DNS/DHCP/HTTP flows, ACLs, and firewall rules.  
+![CCNA](https://img.shields.io/badge/CCNA-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![IP Addressing](https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat-square)
+![Subnetting](https://img.shields.io/badge/Subnetting-0284C7?style=flat-square)
+![VLANs](https://img.shields.io/badge/VLANs-0369A1?style=flat-square)
+![Routing &amp; Switching](https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=flat-square)
+![DNS / DHCP / HTTP](https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat-square)
+![ACLs &amp; Firewall](https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat-square)
+
+### 💻 Programming &amp; Databases
+Structured scripting, embedded logic, web interfaces, relational schema design, querying, and CRUD workflows.  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### 🔌 Operating Systems &amp; IoT
+Windows 10 administration, microcontroller prototyping, sensor telemetry, and actuator control loops.  
+![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=flat-square&logo=windows&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino UNO](https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+### 🧰 Technical Tools
+Virtual topology testing, packet/path verification, virtualization, code editing, and version control.  
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-0D2C40?style=flat-square&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=flat-square&logo=pycharm&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Oracle VirtualBox](https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
 
 ---
 
