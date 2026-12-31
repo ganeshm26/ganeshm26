@@ -1,27 +1,24 @@
 <div align="center">
 
-<!-- Colored "Hi, I'm" + Bold Name Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=120&section=header&text=Hi%2C%20I%27m%20GANESH%20MALAPPANAVAR&fontSize=34&fontColor=38BDF8&fontAlignY=62&desc=Network%20Support%20Engineer%20Aspirant%20%7C%20Computer%20Engineering%20Diploma%20(2024%E2%80%932027)&descAlignY=84&descSize=14&descColor=E2E8F0" alt="Hi, I'm GANESH MALAPPANAVAR" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=115&section=header&text=Hi%2C%20I%27m%20GANESH%20MALAPPANAVAR&fontSize=32&fontColor=38BDF8&fontAlignY=62&desc=Network%20Support%20Engineer%20Aspirant%20%7C%20Computer%20Engineering%20Diploma%20(2024%E2%80%932027)&descAlignY=84&descSize=14&descColor=E2E8F0" alt="Hi, I'm GANESH MALAPPANAVAR" width="100%" />
 
 <br/>
 
-<kbd>&nbsp;🌐 Enterprise Networking&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;🛡️ SD-WAN & Security&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;🔌 Embedded IoT&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;📍 Chennai &amp; Dharwad / Hubballi&nbsp;</kbd>
-
-<br/><br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=flat&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white)](https://github.com/ganeshm26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ganeshm26)
 
 </div>
 
 ---
 
 ## 👤 About Me
+
+![Networking](https://img.shields.io/badge/Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Security](https://img.shields.io/badge/Security-B91C1C?style=for-the-badge&logo=shields&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Databases](https://img.shields.io/badge/Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Hi, I'm Ganesh Malappanavar** — a Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on **enterprise networking, routing & switching, network security fundamentals, and sensor-driven IoT automation**. My background bridges structured lab simulation and real-world system engineering: designing multi-branch **SD-WAN** concepts at a state-level hackathon, building automated hardware telemetry units, and developing database-backed applications. I am targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles where uptime, disciplined troubleshooting, and clear documentation drive reliability.
 
@@ -41,33 +38,33 @@
 ## 🛠️ Tech Stack
 
 ### 🌐 Networking & Security
-![IP Addressing](https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat&logo=internetarchive&logoColor=white)
-![Subnetting](https://img.shields.io/badge/Subnetting-0284C7?style=flat&logo=icloud&logoColor=white)
-![VLANs](https://img.shields.io/badge/VLANs-0369A1?style=flat&logo=vmware&logoColor=white)
-![Routing & Switching](https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=flat&logo=cisco&logoColor=white)
-![DNS / DHCP / HTTP](https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat&logo=cloudflare&logoColor=white)
-![ACLs & Firewall](https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat&logo=shields&logoColor=white)
-![CCNA](https://img.shields.io/badge/CCNA-049FD9?style=flat&logo=cisco&logoColor=white)
+![IP Addressing](https://img.shields.io/badge/IP%20Addressing-0F4C81?style=for-the-badge&logo=internetarchive&logoColor=white)
+![Subnetting](https://img.shields.io/badge/Subnetting-0284C7?style=for-the-badge&logo=icloud&logoColor=white)
+![VLANs](https://img.shields.io/badge/VLANs-0369A1?style=for-the-badge&logo=vmware&logoColor=white)
+![Routing & Switching](https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=for-the-badge&logo=cisco&logoColor=white)
+![DNS / DHCP / HTTP](https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=for-the-badge&logo=cloudflare&logoColor=white)
+![ACLs & Firewall](https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=for-the-badge&logo=shields&logoColor=white)
+![CCNA](https://img.shields.io/badge/CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 
 ### 💻 Languages & Databases
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-64748B?style=flat&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-64748B?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 🔌 Operating Systems & IoT
-![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=flat&logo=windows&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![Arduino UNO](https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat&logo=arduino&logoColor=white)
+![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino UNO](https://img.shields.io/badge/Arduino%20UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ### 🧰 Simulation & Developer Tools
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![GNS3](https://img.shields.io/badge/GNS3-0D2C40?style=flat&logo=linux&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=flat&logo=pycharm&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat&logo=arduino&logoColor=white)
-![Oracle VirtualBox](https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-0D2C40?style=for-the-badge&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Oracle VirtualBox](https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 ---
 
@@ -103,27 +100,28 @@
 
 ## 🏅 Certifications
 
-<kbd>&nbsp;Information Network Cabling&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;C Programming Training&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;Cybersecurity&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;IT Network System Administration&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;AI (Intermediate)&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;IoT (Internet of Things)&nbsp;</kbd>
+![Cablings](https://img.shields.io/badge/Information%20Network%20Cabling-0284C7?style=for-the-badge&logo=checkmarx&logoColor=white)
+![C Training](https://img.shields.io/badge/C%20Programming%20Training-64748B?style=for-the-badge&logo=c&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-B91C1C?style=for-the-badge&logo=shields&logoColor=white)
+![SysAdmin](https://img.shields.io/badge/IT%20Network%20System%20Admin-0F766E?style=for-the-badge&logo=linux&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20(Intermediate)-6D28D9?style=for-the-badge&logo=openai&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ---
 
 ## 🎯 Co-Curricular Activities
 
-- <kbd>&nbsp;REC Class&nbsp;</kbd> — Attended technical session
-- <kbd>&nbsp;Naan Mudhalvan&nbsp;</kbd> — `IT Network System Administrator` · `IT Infrastructure Cabling` · `Industrial Metaverse`
+![REC](https://img.shields.io/badge/REC%20Class-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white)
+![Naan Mudhalvan](https://img.shields.io/badge/Naan%20Mudhalvan-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)
+`IT Network System Administrator` · `IT Infrastructure Cabling` · `Industrial Metaverse`
 
 ---
 
 ## 🏆 Awards
 
-- <kbd>&nbsp;State-Level Hackathon&nbsp;</kbd> — Participant
-- <kbd>&nbsp;Cisco Online Certifications&nbsp;</kbd>
-- <kbd>&nbsp;Government Online Certification&nbsp;</kbd>
+![Hackathon](https://img.shields.io/badge/State--Level%20Hackathon-D97706?style=for-the-badge&logo=trophy&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco%20Online%20Certifications-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Govt](https://img.shields.io/badge/Government%20Online%20Certification-15803D?style=for-the-badge&logo=verified&logoColor=white)
 
 ---
 
