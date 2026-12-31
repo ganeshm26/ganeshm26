@@ -1,6 +1,8 @@
-## 👋 Hi, I'm Ganesh Malappanavar
+## 👋 **Ganesh Malappanavar**
 
-### 🌐 Network Support Engineer Aspirant | 💻 Diploma in Computer Engineering (2024–2027) | 📡 SD-WAN & IoT Builder
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&pause=1100&color=0284C7&center=false&vCenter=true&width=760&lines=Network+Support+Engineer+Aspirant;Diploma+in+Computer+Engineering+(2024%E2%80%932027);SD-WAN+%7C+Routing+%26+Switching+%7C+IoT+Builder" alt="Ganesh Malappanavar Roles" />
+</a>
 
 I am a Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on **enterprise networking, routing & switching, network security fundamentals, and IoT automation**. I enjoy building practical lab topologies, automated hardware systems, and database-backed applications for reliable IT operations.
 
