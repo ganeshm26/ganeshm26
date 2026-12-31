@@ -1,15 +1,21 @@
 <div align="center">
 
-# Ganesh Malappanavar
+<!-- Colored "Hi, I'm" + Bold Name Banner -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=120&section=header&text=Hi%2C%20I%27m%20GANESH%20MALAPPANAVAR&fontSize=34&fontColor=38BDF8&fontAlignY=62&desc=Network%20Support%20Engineer%20Aspirant%20%7C%20Computer%20Engineering%20Diploma%20(2024%E2%80%932027)&descAlignY=84&descSize=14&descColor=E2E8F0" alt="Hi, I'm GANESH MALAPPANAVAR" width="100%" />
 
-<kbd>&nbsp;Network Support Engineer Aspirant&nbsp;</kbd> &nbsp; <kbd>&nbsp;Computer Engineering Diploma (2024–2027)&nbsp;</kbd> &nbsp; <kbd>&nbsp;Chennai & Dharwad / Hubballi&nbsp;</kbd>
+<br/>
+
+<kbd>&nbsp;🌐 Enterprise Networking&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;🛡️ SD-WAN & Security&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;🔌 Embedded IoT&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;📍 Chennai &amp; Dharwad / Hubballi&nbsp;</kbd>
 
 <br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F4C81?style=flat&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ganeshm26)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=flat&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white)](https://github.com/ganeshm26)
 
 </div>
 
@@ -17,7 +23,18 @@
 
 ## 👤 About Me
 
-I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic College, Chennai, focused on enterprise networking, routing and switching, network security fundamentals, and sensor-driven IoT automation. My work combines structured lab simulation with practical system building—ranging from multi-branch SD-WAN design during a state-level hackathon to automated hardware telemetry and database-backed applications. I am targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles where uptime, disciplined root-cause analysis, and clear documentation are essential.
+**Hi, I'm Ganesh Malappanavar** — a Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai**, focused on **enterprise networking, routing & switching, network security fundamentals, and sensor-driven IoT automation**. My background bridges structured lab simulation and real-world system engineering: designing multi-branch **SD-WAN** concepts at a state-level hackathon, building automated hardware telemetry units, and developing database-backed applications. I am targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles where uptime, disciplined troubleshooting, and clear documentation drive reliability.
+
+---
+
+## 🧩 Core Competencies & Operational Focus
+
+| Pillar | Technical Scope | Typical Support & Lab Workflows |
+| :--- | :--- | :--- |
+| **Network Architecture** | IP Addressing, Subnetting, VLANs, Routing & Switching | Topology design, segmentation verification, gateway & trunk checks |
+| **Protocols & Access** | DNS, DHCP, HTTP, ACLs, Firewall Fundamentals | Lease/resolution diagnostics, traffic filtering, reachability audits |
+| **Hardware & Telemetry** | Arduino UNO R3, ESP32, INA219, LDR, DHT11, L298N | Sensor calibration, actuator control loops, fault isolation |
+| **Data & Scripting** | Python, C, HTML5, MySQL | Log/data handling, CRUD workflows, schema consistency |
 
 ---
 
@@ -43,7 +60,7 @@ I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic C
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 ![Arduino UNO](https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat&logo=arduino&logoColor=white)
 
-### 🧰 Tools & Platforms
+### 🧰 Simulation & Developer Tools
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![GNS3](https://img.shields.io/badge/GNS3-0D2C40?style=flat&logo=linux&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
@@ -57,20 +74,20 @@ I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic C
 ## 📌 Engineering Projects
 
 ### 🌐 SD-WAN (Software-Defined Wide Area Network) — *State-Level Hackathon*
-- **Context:** Multi-branch enterprise WANs often suffer from static routing constraints, slow failover, and fragmented policy enforcement.
-- **Architecture & Implementation:** Designed a centralized control-plane model emphasizing dynamic path selection, segmentation, and policy-based traffic steering across distributed sites.
-- **Operational Value:** Improves application continuity, link utilization, and centralized security visibility during transport degradation.
+- **Problem Statement:** Traditional multi-branch WANs often rely on static routing, manual cutovers, and inconsistent policy enforcement across links.
+- **Architecture & Design:** Centralized control-plane concept with dynamic path selection, traffic segmentation, and policy-driven steering across distributed branches.
+- **Operational Impact:** Improves failover resilience, transport utilization, and centralized security visibility during link degradation.
 
 ### ☀️ Automatic Solar Panel Cleaning Machine — *Academic Project*
-- **Context:** Dust and environmental buildup degrade photovoltaic output, while manual washing is labor-intensive and water-inefficient.
-- **Architecture & Implementation:** Engineered an automated cleaning and monitoring unit using **Arduino UNO R3** and **ESP32**, integrated with **INA219** (power/current), **LDR** (illumination), and **DHT11** (ambient conditions) sensors.
-- **Operational Value:** Detects efficiency drops and triggers a **12V mist spray pump** paired with an **L298N-driven microfiber roller** to restore generation with minimal water consumption.
+- **Problem Statement:** Dust accumulation degrades photovoltaic efficiency, while manual washing is labor-intensive and water-inefficient.
+- **Architecture & Design:** Dual-controller hardware automation pairing **Arduino UNO R3** and **ESP32** with **INA219** (power/current), **LDR** (illumination), and **DHT11** (ambient) sensing.
+- **Operational Impact:** Detects efficiency drops and triggers a **12V mist spray pump** with an **L298N-driven microfiber roller** to restore output with minimal water usage.
 - **Stack:** `Python` · `C` · `HTML`
 
 ### 📚 Library Management System — *Mini Project*
-- **Context:** Manual library registers slow down book cataloging, member circulation tracking, due-date checks, and audit accuracy.
-- **Architecture & Implementation:** Built a structured web-based library workflow supporting catalog search, book issuing, returns, member records, and availability updates backed by MySQL.
-- **Operational Value:** Eliminates duplicate ledger entries, accelerates check-in/check-out operations, and keeps real-time stock records accurate.
+- **Problem Statement:** Manual registers slow down cataloging, member circulation tracking, due-date verification, and stock audits.
+- **Architecture & Design:** Structured web-based circulation workflow covering catalog lookup, issuing, returns, member records, and availability state updates backed by **MySQL**.
+- **Operational Impact:** Reduces duplicate ledger entries, accelerates check-in/check-out cycles, and maintains consistent inventory records.
 - **Stack:** `Python` · `C` · `HTML` · `MySQL`
 
 ---
@@ -110,9 +127,15 @@ I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic C
 
 ---
 
-## 📞 Contact
+## 📞 Contact & Working Profile
 
 - **Email:** `ganesh.m.2027@rkmshome.org`
 - **Phone:** `+91 9900462596`
 - **Languages:** Kannada · English · Hindi · Tamil
 - **Location:** 57, Naduvin Oni, Kambaraganavi, Dharwad, Hubballi Dist, Karnataka - 580007
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=48&section=footer&text=Built%20for%20Reliability%20%E2%80%A2%20GANESH%20MALAPPANAVAR&fontSize=13&fontColor=94A3B8" alt="Footer" width="100%" />
+
+</div>
