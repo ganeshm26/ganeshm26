@@ -16,9 +16,9 @@
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ **Technical Skills**
 
-### 🌐 Networking & Security
+### 🌐 **Networking & Security**
 Hierarchical IP addressing, subnetting, VLAN segmentation, static & dynamic routing, switching fundamentals, DNS/DHCP/HTTP flows, ACLs, and firewall rules.  
 <img src="https://img.shields.io/badge/CCNA-049FD9?style=flat&logo=cisco&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat" height="28" />
@@ -28,20 +28,20 @@ Hierarchical IP addressing, subnetting, VLAN segmentation, static & dynamic rout
 <img src="https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat" height="28" />
 <img src="https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat" height="28" />
 
-### 💻 Programming & Databases
+### 💻 **Programming & Databases**
 Structured scripting, embedded logic, web interfaces, relational schema design, querying, and CRUD workflows.  
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/C-64748B?style=flat&logo=c&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" height="28" />
 
-### 🔌 Operating Systems & IoT
+### 🔌 **Operating Systems & IoT**
 Windows 10 administration, microcontroller prototyping, sensor telemetry, and actuator control loops.  
 <img src="https://img.shields.io/badge/Windows%2010-0078D6?style=flat&logo=windows&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat&logo=arduino&logoColor=white" height="28" />
 
-### 🧰 Technical Tools
+### 🧰 **Technical Tools**
 Virtual topology testing, packet/path verification, virtualization, code editing, and version control.  
 <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/GNS3-0D2C40?style=flat&logo=linux&logoColor=white" height="28" />
@@ -53,7 +53,7 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 📌 Engineering Projects
+## 📌 **Engineering Projects**
 
 <p>
   <img src="https://img.shields.io/badge/SD--WAN%20(Software--Defined%20Wide%20Area%20Network)-DBEAFE?style=flat&labelColor=0284C7&logo=cisco&logoColor=white" height="42" alt="SD-WAN" />
@@ -94,7 +94,7 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 🎓 Education
+## 🎓 **Education**
 
 > 🔵 **2024 – 2027**  
 > **Diploma in Computer Engineering**  
@@ -106,7 +106,7 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 🏅 Certifications
+## 🏅 **Certifications**
 
 - **Information Network Cabling**
 - **C Programming Training**
@@ -117,14 +117,14 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 🎯 Co-Curricular Activities
+## 🎯 **Co-Curricular Activities**
 
 - **REC Class** — Attended technical session
 - **Naan Mudhalvan Courses:** `IT Network System Administrator` · `IT Infrastructure Cabling` · `Industrial Metaverse`
 
 ---
 
-## 🏆 Awards & Languages
+## 🏆 **Awards & Languages**
 
 - **State-Level Hackathon Competition** — Participant
 - **Cisco Online Certifications**
@@ -133,7 +133,24 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 📞 Contact Details
+## 🚀 **What I Love Building**
+
+- Resilient multi-branch network topologies and SD-WAN routing lab simulations.
+- Sensor-driven IoT automation and embedded telemetry hardware.
+- Clean, database-backed web applications and operational tooling.
+- Secure, well-documented IT infrastructure workflows.
+
+---
+
+## 🤝 **Open to Opportunities**
+
+I'm interested in **Network Support Engineer**, **IT Support Engineer**, **NOC Technician**, and **Junior Systems Administrator** roles.
+
+I'm always interested in collaborating on practical networking labs, IoT prototypes, and open-source technical documentation.
+
+---
+
+## 📞 **Contact Details**
 
 📞 **Phone:** `990046296`  
 ✉️ **Email:** [ganesh.m.2027@rkmshome.org](mailto:ganesh.m.2027@rkmshome.org)  
@@ -141,3 +158,13 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 🌐 **Portfolio:** [Ganesh Malappanavar](https://ganeshm26.github.io/Ganesh-Malappanavar/)  
 💻 **GitHub:** [ganeshm26](https://github.com/ganeshm26)  
 📍 **Address:** Dharwad, Karnataka, 580007
+
+---
+
+<div align="center">
+
+💜 **Building, Learning, and Growing Every Day.**
+
+⭐ **Thanks for visiting my profile!**
+
+</div>
