@@ -110,10 +110,53 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 *Continuous learning and professional development.*
 
-| | | |
-| :---: | :---: | :---: |
-| 🏅<br/>**Information Network Cabling**<br/>*Provider: Training & Lab*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 💻<br/>**C Programming Training**<br/>*Provider: Technical Program*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 🛡️<br/>**Cybersecurity**<br/>*Provider: Cisco / Online*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) |
-| 🌐<br/>**IT Network System Administration**<br/>*Provider: Naan Mudhalvan*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 🤖<br/>**AI (Intermediate)**<br/>*Provider: Online Certification*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 📡<br/>**IoT (Internet of Things)**<br/>*Provider: Hardware & Lab*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) |
+<table border="0" frame="void" rules="none">
+  <tr>
+    <td align="center" valign="top" width="31%">
+      🏅<br/>
+      <strong>Information Network Cabling</strong><br/>
+      <sub><em>Provider: Training &amp; Lab</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-0284C7?style=flat&color=0284C7" height="24" alt="Certificate of Completion" />
+    </td>
+    <td width="3%"></td>
+    <td align="center" valign="top" width="31%">
+      💻<br/>
+      <strong>C Programming Training</strong><br/>
+      <sub><em>Provider: Technical Program</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-0F4C81?style=flat&color=0F4C81" height="24" alt="Certificate of Completion" />
+    </td>
+    <td width="3%"></td>
+    <td align="center" valign="top" width="31%">
+      🛡️<br/>
+      <strong>Cybersecurity</strong><br/>
+      <sub><em>Provider: Cisco / Online</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-0F766E?style=flat&color=0F766E" height="24" alt="Certificate of Completion" />
+    </td>
+  </tr>
+  <tr><td colspan="5" height="24"></td></tr>
+  <tr>
+    <td align="center" valign="top" width="31%">
+      🌐<br/>
+      <strong>IT Network System Administration</strong><br/>
+      <sub><em>Provider: Naan Mudhalvan</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-1D4ED8?style=flat&color=1D4ED8" height="24" alt="Certificate of Completion" />
+    </td>
+    <td width="3%"></td>
+    <td align="center" valign="top" width="31%">
+      🤖<br/>
+      <strong>AI (Intermediate)</strong><br/>
+      <sub><em>Provider: Online Certification</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-6366F1?style=flat&color=6366F1" height="24" alt="Certificate of Completion" />
+    </td>
+    <td width="3%"></td>
+    <td align="center" valign="top" width="31%">
+      📡<br/>
+      <strong>IoT (Internet of Things)</strong><br/>
+      <sub><em>Provider: Hardware &amp; Lab</em></sub><br/><br/>
+      <img src="https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-0369A1?style=flat&color=0369A1" height="24" alt="Certificate of Completion" />
+    </td>
+  </tr>
+</table>
 
 ---
 
