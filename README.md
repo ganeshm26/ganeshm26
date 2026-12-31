@@ -51,42 +51,41 @@
 
 ## 📌 **Engineering Projects**
 
-<p>
-  <img src="https://img.shields.io/badge/SD--WAN%20(Software--Defined%20Wide%20Area%20Network)-DBEAFE?style=flat&labelColor=0284C7&logo=cisco&logoColor=white" height="42" alt="SD-WAN" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/State--Level%20Hackathon-0F4C81?style=flat&logo=trophy&logoColor=white" height="42" alt="State-Level Hackathon" />
-</p>
-
-- **Context:** Multi-branch enterprise WANs often suffer from static routing bottlenecks, slow failover, and inconsistent policy enforcement.
-- **Technical Explanation:** Designed a centralized control-plane model with dynamic path selection, traffic segmentation, and policy-based routing across distributed branch sites.
-- **Operational Impact:** Improves link utilization, failover resilience, and centralized security visibility during transport degradation.
-- **Stack:** `SD-WAN` · `Routing` · `Security`
-
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/Automatic%20Solar%20Panel%20Cleaning%20Machine-DBEAFE?style=flat&labelColor=0284C7&logo=arduino&logoColor=white" height="42" alt="Automatic Solar Panel Cleaning Machine" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Academic%20Project-0F766E?style=flat&logo=bookstack&logoColor=white" height="42" alt="Academic Project" />
-</p>
-
-- **Context:** Dust and environmental buildup reduce photovoltaic generation while manual washing wastes water and labor.
-- **Technical Explanation:** Built a dual-controller unit using **Arduino UNO R3** and **ESP32** with **INA219** (power/current), **LDR** (illumination), and **DHT11** (ambient) sensors to monitor panel efficiency.
-- **Operational Impact:** Automatically triggers a **12V mist spray pump** and **L298N-driven microfiber roller** on detected power loss to restore output with minimal water usage.
-- **Stack:** `Arduino UNO R3` · `ESP32` · `Python` · `C` · `HTML`
-
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/Library%20Management%20System-DBEAFE?style=flat&labelColor=0284C7&logo=mysql&logoColor=white" height="42" alt="Library Management System" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Mini%20Project-1D4ED8?style=flat&logo=github&logoColor=white" height="42" alt="Mini Project" />
-</p>
-
-- **Context:** Manual library registers slow down cataloging, circulation tracking, due-date verification, and stock audits.
-- **Technical Explanation:** Developed a web-based system for catalog search, book issuing, return workflows, member records, and availability state management backed by **MySQL**.
-- **Operational Impact:** Reduces duplicate ledger entries, speeds up check-in/check-out operations, and keeps inventory records accurate.
-- **Stack:** `Python` · `C` · `HTML` · `MySQL`
+<table>
+  <tr>
+    <td valign="top" width="48%">
+      <div align="center">
+        <img src="https://img.shields.io/badge/%E2%9A%A1%20NETWORK%20ARCHITECTURE-EFF6FF?style=for-the-badge&color=EFF6FF&labelColor=EFF6FF" height="72" alt="SD-WAN Banner" />
+      </div>
+      <br/>
+      <img src="https://img.shields.io/badge/ENTERPRISE%20NETWORKING-DBEAFE?style=flat&color=DBEAFE&labelColor=DBEAFE" height="22" alt="Category" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub><strong>2026</strong></sub>
+      <h3>SD-WAN (Software-Defined Wide Area Network)</h3>
+      <p><sub><strong style="color:#0284C7;">State-Level Hackathon Project</strong></sub></p>
+      <p>Designed a centralized control-plane model with dynamic path selection, traffic segmentation, and policy-based routing across distributed branch sites. Improves failover resilience and security visibility.</p>
+      <img src="https://img.shields.io/badge/SD--WAN-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <img src="https://img.shields.io/badge/Routing-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <img src="https://img.shields.io/badge/Security-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <br/><br/>
+      <sub>🛡️ <strong>Network Lab &amp; Topology</strong></sub>
+    </td>
+    <td width="4%"></td>
+    <td valign="top" width="48%">
+      <div align="center">
+        <img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F%20IOT%20AUTOMATION-EFF6FF?style=for-the-badge&color=EFF6FF&labelColor=EFF6FF" height="72" alt="Solar Cleaning Banner" />
+      </div>
+      <br/>
+      <img src="https://img.shields.io/badge/EMBEDDED%20%26%20IOT-DBEAFE?style=flat&color=DBEAFE&labelColor=DBEAFE" height="22" alt="Category" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub><strong>2026</strong></sub>
+      <h3>Automatic Solar Panel Cleaning Machine</h3>
+      <p><sub><strong style="color:#0284C7;">Academic Engineering Project</strong></sub></p>
+      <p>Built a dual-controller unit using Arduino UNO R3 and ESP32 with INA219, LDR, and DHT11 sensors. Automatically triggers a 12V mist spray pump and L298N roller on power loss to restore output.</p>
+      <img src="https://img.shields.io/badge/Arduino%20UNO%20R3-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <img src="https://img.shields.io/badge/ESP32-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <img src="https://img.shields.io/badge/Python%20%C2%B7%20C%20%C2%B7%20HTML-F1F5F9?style=flat&color=F1F5F9" height="22" />
+      <br/><br/>
+      <sub>⚙️ <strong>Hardware Telemetry System</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
