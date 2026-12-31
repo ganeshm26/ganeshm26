@@ -2,7 +2,7 @@
 
 # Ganesh Malappanavar
 
-**Network Support Engineer Aspirant**  •  **Diploma in Computer Engineering (2024–2027)**  •  **Dharwad / Hubballi & Chennai**
+**Network Support Engineer Aspirant** &nbsp;•&nbsp; **Computer Engineering Diploma (2024–2027)** &nbsp;•&nbsp; **Chennai & Dharwad / Hubballi**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
@@ -15,7 +15,7 @@
 
 ## 👤 About Me
 
-I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic College, Chennai, focused on enterprise networking, routing and switching, cybersecurity fundamentals, and IoT automation. My practical background spans multi-branch SD-WAN architecture from a state-level hackathon, sensor-driven hardware systems, and database-backed web applications. I am looking for entry-level Network Support Engineer, IT Support, or junior systems administration roles where structured troubleshooting and reliability matter.
+I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic College, Chennai, focused on enterprise networking, routing and switching, network security fundamentals, and sensor-driven IoT automation. My work combines structured lab simulation with practical system building—ranging from multi-branch SD-WAN design during a state-level hackathon to automated hardware telemetry and database-backed applications. I am targeting entry-level **Network Support Engineer**, **NOC / IT Support**, and **Junior Systems Administration** roles where uptime, disciplined root-cause analysis, and clear documentation are essential.
 
 ---
 
@@ -52,20 +52,23 @@ I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic C
 
 ---
 
-## 📌 Projects
+## 📌 Engineering Projects
 
 ### 🌐 SD-WAN (Software-Defined Wide Area Network) — *State-Level Hackathon*
-- **Architecture:** Centralized control plane with dynamic path selection and policy-based traffic routing across multiple branches.
-- **Outcomes:** Improved failover resilience, link utilization, and centralized security enforcement.
+- **Context:** Multi-branch enterprise WANs often suffer from static routing constraints, slow failover, and fragmented policy enforcement.
+- **Architecture & Implementation:** Designed a centralized control-plane model emphasizing dynamic path selection, segmentation, and policy-based traffic steering across distributed sites.
+- **Operational Value:** Improves application continuity, link utilization, and centralized security visibility during transport degradation.
 
 ### ☀️ Automatic Solar Panel Cleaning Machine — *Academic Project*
-- **Architecture:** Automated hardware cleaning unit built with **Arduino UNO R3** and **ESP32**, paired with **INA219**, **LDR**, and **DHT11** sensors.
-- **Outcomes:** Triggers a **12V mist spray pump** and **L298N-driven microfiber roller** on power loss to restore output with minimal water usage.
+- **Context:** Dust and environmental buildup degrade photovoltaic output, while manual washing is labor-intensive and water-inefficient.
+- **Architecture & Implementation:** Engineered an automated cleaning and monitoring unit using **Arduino UNO R3** and **ESP32**, integrated with **INA219** (power/current), **LDR** (illumination), and **DHT11** (ambient conditions) sensors.
+- **Operational Value:** Detects efficiency drops and triggers a **12V mist spray pump** paired with an **L298N-driven microfiber roller** to restore generation with minimal water consumption.
 - **Stack:** `Python` · `C` · `HTML`
 
 ### 📚 Book Management System — *Mini Project*
-- **Architecture:** Web-based inventory, issuing, return, and member record management system.
-- **Outcomes:** Streamlined search, update, and tracking workflows with reduced manual ledger errors.
+- **Context:** Manual registers slow down cataloging, circulation tracking, and audit accuracy.
+- **Architecture & Implementation:** Built a web-based inventory and member workflow supporting structured record lookup, issuing, returns, and updates.
+- **Operational Value:** Reduces clerical discrepancies and accelerates day-to-day inventory verification.
 - **Stack:** `Python` · `C` · `HTML` · `MySQL`
 
 ---
