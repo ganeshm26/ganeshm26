@@ -13,15 +13,9 @@
 
 ---
 
-## 🧭 Topics & Domains
+## 👤 About Me
 
-| Topic | Focus | Core Stack |
-| :--- | :--- | :--- |
-| 🌐 **Networking & Routing** | IP Addressing, Subnetting, VLANs, Routing & Switching, DNS/DHCP/HTTP | Cisco Packet Tracer, GNS3, CCNA |
-| 🛡️ **Security & SD-WAN** | ACLs, Firewall Rules, Segmentation, Policy-Based Routing | SD-WAN, Security Fundamentals |
-| 🔌 **IoT & Embedded Systems** | Sensor Telemetry, Wireless Monitoring, Actuators | Arduino UNO R3, ESP32, INA219, LDR, DHT11, L298N |
-| 💻 **Programming & Databases** | Scripting, Web Interfaces, Structured Queries | Python, C, HTML5, MySQL |
-| ☁️ **Systems & Operations** | OS Administration, Virtualization, Version Control | Windows 10, Oracle VirtualBox, GitHub, VS Code |
+I am a Computer Engineering diploma student at Ramakrishna Mission Polytechnic College, Chennai, focused on enterprise networking, routing and switching, cybersecurity fundamentals, and IoT automation. My practical background spans multi-branch SD-WAN architecture from a state-level hackathon, sensor-driven hardware systems, and database-backed web applications. I am looking for entry-level Network Support Engineer, IT Support, or junior systems administration roles where structured troubleshooting and reliability matter.
 
 ---
 
