@@ -108,12 +108,12 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ## 🏅 **Certifications**
 
-- **Information Network Cabling**
-- **C Programming Training**
-- **Cybersecurity**
-- **IT Network System Administration**
-- **AI (Intermediate)**
-- **IoT (Internet of Things)**
+*Continuous learning and professional development.*
+
+| | | |
+| :---: | :---: | :---: |
+| 🏅<br/>**Information Network Cabling**<br/>*Provider: Training & Lab*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 💻<br/>**C Programming Training**<br/>*Provider: Technical Program*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 🛡️<br/>**Cybersecurity**<br/>*Provider: Cisco / Online*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) |
+| 🌐<br/>**IT Network System Administration**<br/>*Provider: Naan Mudhalvan*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 🤖<br/>**AI (Intermediate)**<br/>*Provider: Online Certification*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) | 📡<br/>**IoT (Internet of Things)**<br/>*Provider: Hardware & Lab*<br/>![Certificate](https://img.shields.io/badge/%E2%9C%93%20Certificate%20of%20Completion-EFF6FF?style=flat&color=EFF6FF&labelColor=EFF6FF) |
 
 ---
 
