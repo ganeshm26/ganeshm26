@@ -20,45 +20,45 @@
 
 ### 🌐 Networking & Security
 Hierarchical IP addressing, subnetting, VLAN segmentation, static & dynamic routing, switching fundamentals, DNS/DHCP/HTTP flows, ACLs, and firewall rules.  
-<img src="https://img.shields.io/badge/CCNA-049FD9?style=flat&logo=cisco&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat" height="26" />
-<img src="https://img.shields.io/badge/Subnetting-0284C7?style=flat" height="26" />
-<img src="https://img.shields.io/badge/VLANs-0369A1?style=flat" height="26" />
-<img src="https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=flat" height="26" />
-<img src="https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat" height="26" />
-<img src="https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat" height="26" />
+<img src="https://img.shields.io/badge/CCNA-049FD9?style=flat&logo=cisco&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/IP%20Addressing-0F4C81?style=flat" height="28" />
+<img src="https://img.shields.io/badge/Subnetting-0284C7?style=flat" height="28" />
+<img src="https://img.shields.io/badge/VLANs-0369A1?style=flat" height="28" />
+<img src="https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=flat" height="28" />
+<img src="https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=flat" height="28" />
+<img src="https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=flat" height="28" />
 
 ### 💻 Programming & Databases
 Structured scripting, embedded logic, web interfaces, relational schema design, querying, and CRUD workflows.  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/C-64748B?style=flat&logo=c&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" height="26" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/C-64748B?style=flat&logo=c&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" height="28" />
 
 ### 🔌 Operating Systems & IoT
 Windows 10 administration, microcontroller prototyping, sensor telemetry, and actuator control loops.  
-<img src="https://img.shields.io/badge/Windows%2010-0078D6?style=flat&logo=windows&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat&logo=arduino&logoColor=white" height="26" />
+<img src="https://img.shields.io/badge/Windows%2010-0078D6?style=flat&logo=windows&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Arduino%20UNO-00979D?style=flat&logo=arduino&logoColor=white" height="28" />
 
 ### 🧰 Technical Tools
 Virtual topology testing, packet/path verification, virtualization, code editing, and version control.  
-<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/GNS3-0D2C40?style=flat&logo=linux&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/PyCharm-21D789?style=flat&logo=pycharm&logoColor=black" height="26" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat&logo=arduino&logoColor=white" height="26" />
-<img src="https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white" height="26" />
+<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/GNS3-0D2C40?style=flat&logo=linux&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/PyCharm-21D789?style=flat&logo=pycharm&logoColor=black" height="28" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat&logo=arduino&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white" height="28" />
 
 ---
 
 ## 📌 Engineering Projects
 
 <p>
-  <img src="https://img.shields.io/badge/SD--WAN%20(Software--Defined%20Wide%20Area%20Network)-DBEAFE?style=flat&labelColor=0284C7&logo=cisco&logoColor=white" height="30" alt="SD-WAN" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/State--Level%20Hackathon-0F4C81?style=flat&logo=trophy&logoColor=white" height="30" alt="State-Level Hackathon" />
+  <img src="https://img.shields.io/badge/SD--WAN%20(Software--Defined%20Wide%20Area%20Network)-DBEAFE?style=flat&labelColor=0284C7&logo=cisco&logoColor=white" height="42" alt="SD-WAN" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/State--Level%20Hackathon-0F4C81?style=flat&logo=trophy&logoColor=white" height="42" alt="State-Level Hackathon" />
 </p>
 
 - **Context:** Multi-branch enterprise WANs often suffer from static routing bottlenecks, slow failover, and inconsistent policy enforcement.
@@ -69,9 +69,9 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/Automatic%20Solar%20Panel%20Cleaning%20Machine-DBEAFE?style=flat&labelColor=0284C7&logo=arduino&logoColor=white" height="30" alt="Automatic Solar Panel Cleaning Machine" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Academic%20Project-0F766E?style=flat&logo=bookstack&logoColor=white" height="30" alt="Academic Project" />
+  <img src="https://img.shields.io/badge/Automatic%20Solar%20Panel%20Cleaning%20Machine-DBEAFE?style=flat&labelColor=0284C7&logo=arduino&logoColor=white" height="42" alt="Automatic Solar Panel Cleaning Machine" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Academic%20Project-0F766E?style=flat&logo=bookstack&logoColor=white" height="42" alt="Academic Project" />
 </p>
 
 - **Context:** Dust and environmental buildup reduce photovoltaic generation while manual washing wastes water and labor.
@@ -82,9 +82,9 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/Library%20Management%20System-DBEAFE?style=flat&labelColor=0284C7&logo=mysql&logoColor=white" height="30" alt="Library Management System" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Mini%20Project-1D4ED8?style=flat&logo=github&logoColor=white" height="30" alt="Mini Project" />
+  <img src="https://img.shields.io/badge/Library%20Management%20System-DBEAFE?style=flat&labelColor=0284C7&logo=mysql&logoColor=white" height="42" alt="Library Management System" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Mini%20Project-1D4ED8?style=flat&logo=github&logoColor=white" height="42" alt="Mini Project" />
 </p>
 
 - **Context:** Manual library registers slow down cataloging, circulation tracking, due-date verification, and stock audits.
