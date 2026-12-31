@@ -6,10 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&pause=1100&color=0284C7&center=true&vCenter=true&width=760&lines=Network+Support+Engineer+%26+IT+Support+Aspirant;Diploma+in+Computer+Engineering+(2024%E2%80%932027);SD-WAN+%7C+Routing+%26+Switching+%7C+IoT+Builder" alt="Ganesh Malappanavar Roles" />
 </a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F4C81?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
-[![Email](https://img.shields.io/badge/Email-0284C7?style=flat-square&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
-[![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/ganeshm26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F4C81?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-malappanavar-953167453)
+[![Email](https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganesh.m.2027@rkmshome.org)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ganeshm26.github.io/Ganesh-Malappanavar/)
+[![GitHub](https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ganeshm26)
 
 </div>
 
@@ -58,19 +58,29 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ## 📌 Engineering Projects
 
-### <kbd>&nbsp;🌐 SD-WAN (Software-Defined Wide Area Network)&nbsp;</kbd> &nbsp; ![Hackathon](https://img.shields.io/badge/State--Level%20Hackathon-0F4C81?style=flat-square)
+![SD-WAN](https://img.shields.io/badge/SD--WAN%20(Software--Defined%20Wide%20Area%20Network)-DBEAFE?style=for-the-badge&labelColor=0284C7&logo=cisco&logoColor=white)
+![State Level Hackathon](https://img.shields.io/badge/State--Level%20Hackathon-0F4C81?style=for-the-badge&logo=trophy&logoColor=white)
+
 - **Context:** Multi-branch enterprise WANs often suffer from static routing bottlenecks, slow failover, and inconsistent policy enforcement.
 - **Technical Explanation:** Designed a centralized control-plane model with dynamic path selection, traffic segmentation, and policy-based routing across distributed branch sites.
 - **Operational Impact:** Improves link utilization, failover resilience, and centralized security visibility during transport degradation.
 - **Stack:** `SD-WAN` · `Routing` · `Security`
 
-### <kbd>&nbsp;☀️ Automatic Solar Panel Cleaning Machine&nbsp;</kbd> &nbsp; ![Academic](https://img.shields.io/badge/Academic%20Project-0F766E?style=flat-square)
+<br/>
+
+![Solar Panel Cleaning](https://img.shields.io/badge/Automatic%20Solar%20Panel%20Cleaning%20Machine-DBEAFE?style=for-the-badge&labelColor=0284C7&logo=arduino&logoColor=white)
+![Academic Project](https://img.shields.io/badge/Academic%20Project-0F766E?style=for-the-badge&logo=bookstack&logoColor=white)
+
 - **Context:** Dust and environmental buildup reduce photovoltaic generation while manual washing wastes water and labor.
 - **Technical Explanation:** Built a dual-controller unit using **Arduino UNO R3** and **ESP32** with **INA219** (power/current), **LDR** (illumination), and **DHT11** (ambient) sensors to monitor panel efficiency.
 - **Operational Impact:** Automatically triggers a **12V mist spray pump** and **L298N-driven microfiber roller** on detected power loss to restore output with minimal water usage.
 - **Stack:** `Arduino UNO R3` · `ESP32` · `Python` · `C` · `HTML`
 
-### <kbd>&nbsp;📚 Library Management System&nbsp;</kbd> &nbsp; ![Mini Project](https://img.shields.io/badge/Mini%20Project-1D4ED8?style=flat-square)
+<br/>
+
+![Library Management](https://img.shields.io/badge/Library%20Management%20System-DBEAFE?style=for-the-badge&labelColor=0284C7&logo=mysql&logoColor=white)
+![Mini Project](https://img.shields.io/badge/Mini%20Project-1D4ED8?style=for-the-badge&logo=github&logoColor=white)
+
 - **Context:** Manual library registers slow down cataloging, circulation tracking, due-date verification, and stock audits.
 - **Technical Explanation:** Developed a web-based system for catalog search, book issuing, return workflows, member records, and availability state management backed by **MySQL**.
 - **Operational Impact:** Reduces duplicate ledger entries, speeds up check-in/check-out operations, and keeps inventory records accurate.
@@ -87,19 +97,36 @@ Virtual topology testing, packet/path verification, virtualization, code editing
 
 ---
 
-## 🏅 Certifications, Co-Curricular Activities &amp; Awards
+## 🏅 Certifications
 
-| Certifications | Co-Curricular Activities | Awards &amp; Languages |
-| :--- | :--- | :--- |
-| • Information Network Cabling<br>• C Programming Training<br>• Cybersecurity<br>• IT Network System Administration<br>• AI (Intermediate)<br>• IoT (Internet of Things) | • Attended **REC Class**<br>• **Naan Mudhalvan:** IT Network System Administrator<br>• **Naan Mudhalvan:** IT Infrastructure Cabling<br>• **Naan Mudhalvan:** Industrial Metaverse | • **State-Level Hackathon** — Participant<br>• **Cisco Online Certifications**<br>• **Government Online Certification**<br>• **Languages:** Kannada · English · Hindi · Tamil |
+- **Information Network Cabling**
+- **C Programming Training**
+- **Cybersecurity**
+- **IT Network System Administration**
+- **AI (Intermediate)**
+- **IoT (Internet of Things)**
+
+---
+
+## 🎯 Co-Curricular Activities
+
+- **REC Class** — Attended technical session
+- **Naan Mudhalvan Courses:** `IT Network System Administrator` · `IT Infrastructure Cabling` · `Industrial Metaverse`
+
+---
+
+## 🏆 Awards &amp; Languages
+
+- **State-Level Hackathon Competition** — Participant
+- **Cisco Online Certifications**
+- **Government Online Certification**
+- **Languages Known:** Kannada · English · Hindi · Tamil
 
 ---
 
 ## 📞 Contact Details
 
-| Field | Value |
-| :--- | :--- |
-| **Phone** | `990046296` |
-| **Email** | `ganesh.m.2027@rkmshome.org` |
-| **LinkedIn** | [ganesh malappanavar](https://www.linkedin.com/in/ganesh-malappanavar-953167453) |
-| **Address** | Dharwad, Karnataka, 580007 |
+📞 **Phone:** `990046296`  
+✉️ **Email:** [ganesh.m.2027@rkmshome.org](mailto:ganesh.m.2027@rkmshome.org)  
+🔗 **LinkedIn:** [ganesh malappanavar](https://www.linkedin.com/in/ganesh-malappanavar-953167453)  
+📍 **Address:** Dharwad, Karnataka, 580007
